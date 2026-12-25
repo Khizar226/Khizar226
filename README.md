@@ -56,6 +56,7 @@ slop-scanner scan ./repo --fail-on high
 | Project | What it is | Security / engineering highlight | Stack |
 |---|---|---|---|
 | [**slop-scanner**](https://github.com/Khizar226/slop-scanner) | CLI that detects and strips hidden prompt injections before AI agents read them | 36-vector red team (0 bypasses), recursive payload decoding, 144 tests, cross-OS CI | Python, Typer, Rich, pytest |
+| [**khb-softpro**](https://github.com/Khizar226/khb-softpro) ([demo](https://khizar226.github.io/khb-softpro/)) | Store management for a fragrance business: gram-based pricing, stock, PDF invoices, client balances | Approved accounts only and locked invoices, enforced by Firestore rules; concurrent sales tested with several users | JavaScript, Firebase Auth, Firestore, jsPDF |
 | [**flask-ecommerce-store**](https://github.com/Khizar226/flask-ecommerce-store) | Online store with accounts, cart, order history and Stripe Checkout | Payments verified server-to-server, signature-checked webhooks, server-side pricing, CSRF | Python, Flask, SQLAlchemy, Stripe |
 | [**khb-finance**](https://github.com/Khizar226/khb-finance) | Personal finance tracker: ledger, assets, loans, budgeting | Per-user isolation via owner-only Firestore rules, TOTP 2FA with recovery codes | JavaScript (ES modules), Firebase Auth, Firestore |
 | [**UltraPDFConvert**](https://github.com/Khizar226/UltraPDFConvert) | PDF ⇄ image converter and merger | Fully client-side: files never leave the browser | JavaScript, pdf.js, pdf-lib, jsPDF |
